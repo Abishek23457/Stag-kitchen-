@@ -51,7 +51,7 @@
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/hari1vkp/Stagkitchen
+   git clone https://github.com/Abishek23457/Stagkitchen
    cd StagKitchen
    ```
 
@@ -233,6 +233,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 **StagKitchen Team:**
 - **Hariharasudhan R** - Lead Developer & Project Creator
+- **AbishekBalu B** - Team Member
 
 ## 🙏 Acknowledgments
 
