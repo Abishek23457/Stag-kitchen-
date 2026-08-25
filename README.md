@@ -232,8 +232,10 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ## 👥 Team
 
 **StagKitchen Team:**
-- **Hariharasudhan R** - Lead Developer & Project Creator
-- **AbishekBalu B** - Team Member
+- **Hariharasudhan R** - Lead Developer of the project.
+- **AbishekBalu B** - Team Member.
+- **Karthy M** -Team Member.
+- **Karthika K -Team Member.
 
 ## 🙏 Acknowledgments
 
